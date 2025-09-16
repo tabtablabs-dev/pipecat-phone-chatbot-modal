@@ -1,0 +1,10 @@
+[project]
+name = "pipecat-phone-chatbot-modal"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pipecat-ai[cartesia,daily,deepgram,openai,runner,silero,webrtc]>=0.0.85",
+    "pipecatcloud>=0.2.4",
+]

@@ -1,0 +1,6 @@
+agent_name = "pstn-sip-modal"
+image = "<docker-registry>/pstn-sip-modal:0.1"
+secret_set = "pstn-sip-modal-secrets"
+
+[scaling]
+min_agents = 0

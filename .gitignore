@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+.venv/
+.env
+*.pyc
+
+# Node/General
+.DS_Store
+*.log
+
+# Build
+*.egg-info/
+.dist/
+build/
+dist/
+
+# Docker
+*.tar
+
+# UV cache
+.uv/
+uv.lock
+
+# Misc
+.ngrok2/
+pcc-deploy.toml
